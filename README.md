@@ -49,24 +49,3 @@ Provide the primary entry point and a minimal example:
 python main.py --input <path-or-source>
 ```
 
-## Configuration & Models
-
-- **Models / Weights:** List pretrained models, checkpoints, or download links.
-- **Parameters:** Document confidence thresholds, frame rates, window sizes, or environment variables.
-
-## Evaluation & Limitations
-
-- Summarize dataset splits, metrics (precision, recall, F1, latency), and hardware requirements.
-- Note false-positive risks, edge cases, and privacy/consent requirements before any real-world deployment.
-
-## Contributing
-
-1. Fork the repository.
-2. Create a feature branch (`git checkout -b feature/your-change`).
-3. Commit your changes (`git commit -m "Add your change"`).
-4. Push to the branch (`git push origin feature/your-change`).
-5. Open a pull request.
-
-## License
-
-Specify your license (e.g., MIT, Apache-2.0) or add a `LICENSE` file.
